@@ -26,3 +26,21 @@ Source file:
 
 Result:
 ![](http://1click.lv/r.jpg)
+
+
+> C:\Temp\Excel>SqlOverExcel.exe -in="C:\Temp\Excel\TwoWorksheets.xlsx" -query="SELECT [Table1$].[ID], [Table2$].[ValueAddon], [Table1$].[TextValue] FROM [Table1$] LEFT JOIN [Table2$] ON [Table1$].[IKeyID] = [Table2$].[ID]" -acever=12.0
+>
+>
+> SQL Query execution running at: 6:22:21 PM
+>
+> |
+>
+> SQL Query execution completed at: 6:22:21 PM
+>
+>
+> 12      Super 1       Test 100
+>
+> 14      Super 2       Test 200
+>
+> Press any key for continue...
+
