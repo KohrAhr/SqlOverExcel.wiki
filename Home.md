@@ -16,3 +16,11 @@ Requirements:
 _Download Microsoft Access Database Engine 2010 Redistributable from https://www.microsoft.com/en-us/download/details.aspx?id=13255_
 
 _Download Microsoft Access Database Engine 2016 Redistributable from https://www.microsoft.com/en-us/download/details.aspx?id=54920_
+
+## Sample
+Source file:
+![](http://1click.lv/t1.jpg)
+![](http://1click.lv/t2.jpg)
+
+Result:
+![](http://1click.lv/r.jpg)
