@@ -18,14 +18,8 @@ _Download Microsoft Access Database Engine 2010 Redistributable from https://www
 _Download Microsoft Access Database Engine 2016 Redistributable from https://www.microsoft.com/en-us/download/details.aspx?id=54920_
 
 ## Sample
-Source file:
 
-![](http://1click.lv/t1.jpg)
-
-![](http://1click.lv/t2.jpg)
-
-Result:
-![](http://1click.lv/r.jpg)
+![SQL Over Excel](http://1click.lv/github/sqloverexcel/sql_over_excel.jpg)
 
 
 > C:\Temp\Excel>SqlOverExcel.exe -in="C:\Temp\Excel\TwoWorksheets.xlsx" -query="SELECT [Table1$].[ID], [Table2$].[ValueAddon], [Table1$].[TextValue] FROM [Table1$] LEFT JOIN [Table2$] ON [Table1$].[IKeyID] = [Table2$].[ID]" -acever=12.0
